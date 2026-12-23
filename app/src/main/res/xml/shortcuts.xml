@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_search"
+        android:shortcutId="search_apps"
+        android:shortcutLongLabel="@string/shortcut_search_long"
+        android:shortcutShortLabel="@string/shortcut_search_short">
+        <intent
+            android:action="com.example.action.OPEN_DRAWER"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.aistudio.foliolauncher.mkrvtp" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_ask"
+        android:shortcutId="ask_gemini"
+        android:shortcutLongLabel="@string/shortcut_gemini_long"
+        android:shortcutShortLabel="@string/shortcut_gemini_short">
+        <intent
+            android:action="com.example.action.OPEN_GEMINI"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.aistudio.foliolauncher.mkrvtp" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_settings"
+        android:shortcutId="open_settings"
+        android:shortcutLongLabel="@string/shortcut_settings_long"
+        android:shortcutShortLabel="@string/shortcut_settings_short">
+        <intent
+            android:action="com.example.action.OPEN_SETTINGS"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.aistudio.foliolauncher.mkrvtp" />
+    </shortcut>
+</shortcuts>

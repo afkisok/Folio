@@ -1,0 +1,216 @@
+<resources>
+    <string name="app_name">Folio</string>
+
+    <!-- Masthead & Greeting -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="greeting_night">Quiet hours</string>
+
+    <!-- Top Utility Bar -->
+    <string name="cd_quick_settings">Open quick settings</string>
+    <string name="cd_refresh_apps">Refresh apps and weather</string>
+    <string name="cd_toggle_theme">Toggle light or dark mode</string>
+
+    <!-- Pinned Apps Card -->
+    <string name="section_pinned_apps">PINNED APPS</string>
+    <string name="action_all_apps">All Apps</string>
+    <string name="pinned_empty_title">No pinned apps yet</string>
+    <string name="swipe_up_hint">Swipe up for all apps</string>
+
+    <!-- Context Strip -->
+    <string name="context_date_label">TODAY</string>
+    <string name="context_weather_label">WEATHER</string>
+    <string name="context_weather_unavailable">—</string>
+    <string name="context_weather_loading">Updating forecast…</string>
+    <string name="context_weather_error">Offline</string>
+    <string name="media_none_playing">No media playing</string>
+    <string name="media_audio_playing">Media playing</string>
+    <string name="cd_media_toggle_play_pause">Toggle play or pause</string>
+    <string name="cd_media_skip_next">Skip to next track</string>
+    <string name="cd_media_skip_previous">Skip to previous track</string>
+    <string name="quick_phone">Phone</string>
+    <string name="quick_messages">Messages</string>
+    <string name="quick_camera">Camera</string>
+    <string name="quick_files">Files</string>
+
+    <!-- App Drawer -->
+    <string name="drawer_search_placeholder">Search apps…</string>
+    <string name="drawer_suggested_label">SUGGESTED</string>
+    <string name="drawer_clear_search">Clear search</string>
+    <string name="drawer_empty_results">No matching results found.</string>
+    <string name="drawer_ask_gemini_action">Ask Gemini about \"%1$s\"</string>
+    <string name="drawer_app_count">%1$d apps</string>
+    <string name="drawer_loading">Indexing apps…</string>
+    <string name="cd_app_drawer_handle">App drawer handle</string>
+    <string name="notification_listener_label">Folio notification search</string>
+    <string name="search_sources_label">SEARCH ACCESS</string>
+    <string name="search_allow_action">Allow</string>
+    <string name="search_enable_action">Enable</string>
+    <string name="search_contacts_hint">Search phone numbers &amp; contacts</string>
+    <string name="search_notifications_hint">Read active notifications</string>
+    <string name="search_sms_hint">Search recent text messages</string>
+    <string name="search_calendar_hint">Search upcoming events</string>
+    <string name="search_files_hint">Allow All Files Access to search internal storage</string>
+    <string name="search_widget_pin_unavailable">Home screen pinning not supported</string>
+    <string name="search_file_no_viewer">No app found to open this file</string>
+
+    <!-- App Actions Sheet -->
+    <string name="app_action_micro_label">APPLICATION</string>
+    <string name="app_action_drawer_category_label">CATEGORY</string>
+    <string name="app_action_home_pinned">Pinned</string>
+    <string name="app_action_actions_label">ACTIONS</string>
+    <string name="app_action_app_shortcuts_label">SHORTCUTS</string>
+    <string name="app_shortcuts_default_home_required">DEFAULT HOME REQUIRED</string>
+    <string name="app_shortcuts_empty">NO SHORTCUTS</string>
+    <string name="app_shortcuts_loading">LOADING…</string>
+    <string name="app_shortcuts_static_tag">STATIC</string>
+    <string name="app_action_share">Share App</string>
+    <string name="app_action_uninstall">Uninstall</string>
+    <string name="category_all">All</string>
+    <string name="app_action_open">Open App</string>
+    <string name="app_action_pin">Pin to Home</string>
+    <string name="app_action_unpin">Unpin from Home</string>
+    <string name="app_action_info">App Info</string>
+    <string name="app_action_pin_limit">Up to 6 pinned apps shown on home</string>
+    <string name="app_launch_error">Unable to open %1$s</string>
+
+    <!-- Static App Shortcuts -->
+    <string name="shortcut_search_short">Search</string>
+    <string name="shortcut_search_long">Search all apps</string>
+    <string name="shortcut_gemini_short">Ask Gemini</string>
+    <string name="shortcut_gemini_long">Quick Gemini query</string>
+    <string name="shortcut_settings_short">Settings</string>
+    <string name="shortcut_settings_long">Folio settings</string>
+
+    <!-- Quick Settings Sheet -->
+    <string name="settings_title">Folio Settings</string>
+    <string name="settings_appearance_label">APPEARANCE</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_display_label">MONOSPACE &amp; DETAILS</string>
+    <string name="settings_24h_time">24-hour clock</string>
+    <string name="settings_24h_time_desc">Display time in 24-hour format</string>
+    <string name="settings_show_icons">Show app icons</string>
+    <string name="settings_show_icons_desc">Render minimal offline dot-matrix app icons</string>
+    <string name="settings_default_home">Set as Default Home</string>
+    <string name="settings_default_home_desc">Choose Folio under Home app settings</string>
+
+    <!-- Gemini Sheet -->
+    <string name="gemini_title">Ask Gemini</string>
+    <string name="gemini_input_placeholder">Ask a brief question…</string>
+    <string name="gemini_send">Send</string>
+    <string name="gemini_thinking">Thinking…</string>
+    <string name="gemini_clear">Clear</string>
+    <string name="gemini_retry">Retry</string>
+    <string name="gemini_error_timeout">Request timed out. Please try again.</string>
+    <string name="gemini_error_empty">Received an empty response.</string>
+
+    <!-- Folio Workspace & Agenda -->
+    <string name="section_agenda_glance">TODAY\'S GLANCE</string>
+    <string name="agenda_empty_today">No remaining events today</string>
+    <string name="agenda_permission_prompt">Tap to enable calendar glance</string>
+    <string name="ambient_battery_label">Battery</string>
+    <string name="ambient_alarm_label">Next alarm</string>
+    <string name="ambient_no_alarm">No upcoming alarm</string>
+    <string name="web_search_section">INSTANT WEB SEARCH</string>
+    <string name="web_search_fallback">Search the web for \"%1$s\"</string>
+
+    <!-- Widgets Pane (Page 0) -->
+    <string name="widgets_eyebrow">UTILITIES</string>
+    <string name="widgets_title">Today</string>
+    <string name="widgets_calendar_label">CALENDAR</string>
+    <string name="widgets_calendar_empty">No events this month</string>
+    <string name="widgets_calendar_day_empty">No events scheduled</string>
+    <string name="widgets_calendar_prev_month">Previous month</string>
+    <string name="widgets_calendar_next_month">Next month</string>
+    <string name="widgets_calendar_permission_title">Calendar access needed</string>
+    <string name="widgets_calendar_permission_action">Allow access</string>
+    <string name="widgets_clock_label">CLOCK</string>
+    <string name="widgets_compass_label">COMPASS</string>
+    <string name="widgets_compass_unavailable">Unavailable</string>
+    <string name="widgets_weather_label">WEATHER</string>
+    <string name="widgets_weather_unavailable">Offline</string>
+    <string name="widgets_focus_label">FOCUS</string>
+    <string name="widgets_focus_mode_pomo">Pomo</string>
+    <string name="widgets_focus_mode_15m">15m</string>
+    <string name="widgets_focus_mode_25">25m</string>
+    <string name="widgets_focus_mode_50">50m</string>
+    <string name="widgets_focus_mode_breath">Breath</string>
+    <string name="widgets_focus_phase_focus">Focus</string>
+    <string name="widgets_focus_phase_break">Break</string>
+    <string name="widgets_focus_auto_phase">Auto</string>
+    <string name="widgets_focus_manual_phase">Manual</string>
+    <string name="widgets_focus_start">Start timer</string>
+    <string name="widgets_focus_pause">Pause timer</string>
+    <string name="widgets_focus_reset">Reset timer</string>
+    <string name="widgets_focus_inhale">Inhale</string>
+    <string name="widgets_focus_hold">Hold</string>
+    <string name="widgets_focus_exhale">Exhale</string>
+    <string name="widgets_focus_ready">Ready</string>
+    <string name="widgets_focus_complete">Complete</string>
+    <string name="widgets_scratchpad_label">SCRATCHPAD</string>
+    <string name="widgets_scratchpad_placeholder">Tap to jot a note…</string>
+    <string name="widgets_scratchpad_edit_title">Scratchpad</string>
+    <string name="widgets_scratchpad_clear">Clear</string>
+    <string name="widgets_scratchpad_done">Done</string>
+    <string name="widgets_open_keep">Open Google Keep</string>
+    <string name="widgets_google_search_label">GOOGLE SEARCH</string>
+    <string name="widgets_google_search_placeholder">Search Google…</string>
+    <string name="widgets_google_search_action">Search</string>
+    <string name="widgets_customize_action">Customize</string>
+    <string name="widgets_menu_eyebrow">WIDGETS MENU</string>
+    <string name="widgets_menu_title">Layout &amp; Sizes</string>
+    <string name="widgets_menu_subtitle">4-column grid · tap a size to resize</string>
+    <string name="widgets_menu_reset">Reset layout</string>
+    <string name="widgets_menu_done">Done</string>
+    <string name="widgets_menu_empty">All widgets hidden. Tap Customize to add them back.</string>
+    <string name="widgets_menu_move_up">Move widget up</string>
+    <string name="widgets_menu_move_down">Move widget down</string>
+    <string name="widgets_edit_done">Done</string>
+    <string name="widgets_edit_eyebrow">EDITING WIDGETS</string>
+    <string name="widgets_edit_hint">Hold &amp; drag to move · Scroll freely · Drag handles to resize</string>
+    <string name="widgets_edit_hidden_label">HIDDEN WIDGETS</string>
+    <string name="widgets_edit_hide_cd">Hide %1$s widget</string>
+    <string name="widgets_edit_show_cd">Show %1$s widget</string>
+    <string name="widgets_edit_handle_corner_cd">Drag corner handle to resize %1$s</string>
+    <string name="widgets_edit_handle_width_cd">Drag width handle to resize %1$s</string>
+    <string name="widgets_edit_handle_height_cd">Drag height handle to resize %1$s</string>
+    <string name="widget_name_calendar">Calendar</string>
+    <string name="widget_name_clock">Clock</string>
+    <string name="widget_name_compass">Compass</string>
+    <string name="widget_name_google_search">Google Search</string>
+    <string name="widget_name_weather">Weather</string>
+    <string name="widget_name_timer">Timer</string>
+    <string name="widget_name_note">Note</string>
+
+    <!-- Digital Wellbeing Pane (Page 2) & App Limits -->
+    <string name="wellbeing_eyebrow">SCREEN TIME · TODAY</string>
+    <string name="wellbeing_hourly_label">HOURLY ACTIVITY</string>
+    <string name="wellbeing_top_apps_label">MOST USED TODAY</string>
+    <string name="wellbeing_empty">No app activity recorded yet today</string>
+    <string name="wellbeing_permission_title">Usage access required</string>
+    <string name="wellbeing_permission_desc">Allow Folio to read today\'s screen time and hourly activity from Android Usage Access.</string>
+    <string name="wellbeing_permission_action">Open Usage Access</string>
+    <string name="wellbeing_refresh_cd">Refresh screen time</string>
+    <string name="wellbeing_limit_badge">Limit</string>
+    <string name="wellbeing_limit_reached">Limit reached</string>
+    <string name="wellbeing_limit_set_title">Set Daily Limit</string>
+    <string name="wellbeing_limit_off">Off</string>
+    <string name="wellbeing_limit_15m">15m</string>
+    <string name="wellbeing_limit_30m">30m</string>
+    <string name="wellbeing_limit_1h">1h</string>
+    <string name="wellbeing_limit_2h">2h</string>
+    <string name="wellbeing_limit_override_title">Daily limit reached</string>
+    <string name="wellbeing_limit_override_desc">You\'ve reached your daily limit for %1$s. Take a mindful pause, or continue for today.</string>
+    <string name="wellbeing_limit_override_pause">Take a break</string>
+    <string name="wellbeing_limit_override_continue">Continue anyway</string>
+    <string name="wellbeing_top_apps_expand">Expand most used apps</string>
+    <string name="wellbeing_top_apps_collapse">Collapse most used apps</string>
+
+    <!-- Home Pager Indicator Accessibility -->
+    <string name="pager_widgets_label">Widgets pane, page 1 of 3</string>
+    <string name="pager_home_label">Home pane, page 2 of 3</string>
+    <string name="pager_wellbeing_label">Digital Wellbeing pane, page 3 of 3</string>
+</resources>
